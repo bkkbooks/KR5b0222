@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5b0222/v1
+canonical_location: https://kanripo.org/bkk/KR5b0222/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 太上靈寶玉匱明真齋懺方儀
+  identifiers:
+    alt_id:
+    - DZ0519
+  date: '2015-08-29 00:14:27.795280'
+  source:
+    repository: kanripo
+    path: KR5b0222
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0222_000.yaml, hash: 'sha256:baa9b018b05876c1782f33631cdecd295b272730d3310ae179aa36235678cf20'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0222_000.markers.yaml, hash: 'sha256:89e441ab49d73a41736fae706f821b7cc348fb39ae3702ca2a56cf8ff5b9153c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0222_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2190
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:d1bf1784b78f582965aafe591f42ad0b9e9229e9fc0a1e92020164f26ae112bf
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
